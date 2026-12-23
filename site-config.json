@@ -1,0 +1,55 @@
+{
+  "name": "Tanmay",
+  "handle": "Tanmay.Sudo",
+  "githubUsername": "YOUR_GITHUB_USERNAME",
+  "socials": [
+    {
+      "label": "Instagram · @tanmay.sudo",
+      "url": "https://www.instagram.com/tanmay.sudo/"
+    },
+    {
+      "label": "Instagram · @tanma_y.dnf",
+      "url": "https://www.instagram.com/tanma_y.dnf/"
+    }
+  ],
+  "emails": [
+    "tanmaydatta985@gmail.com",
+    "tanmaydatta986@gmail.com",
+    "tanmaydatta987@gmail.com"
+  ],
+  "slides": [
+    {
+      "title": "Tanmay.Sudo",
+      "subtitle": "Portrait · Agartala",
+      "image": "./assets/avatar.jpg",
+      "c1": "#b3122a",
+      "c2": "#d08a2e",
+      "c3": "#5a1a2a"
+    },
+    {
+      "title": "Green Light Tunnel",
+      "subtitle": "Night Snapshot",
+      "image": "./assets/tunnel.jpg",
+      "c1": "#15803d",
+      "c2": "#4ade80",
+      "c3": "#052e16"
+    },
+    {
+      "title": "Color Walkway",
+      "subtitle": "Evening Walk",
+      "image": "./assets/walkway.jpg",
+      "c1": "#7b5cff",
+      "c2": "#ff6b57",
+      "c3": "#1e1b4b"
+    },
+    {
+      "title": "Festival Stage",
+      "subtitle": "Pandal Backdrop",
+      "image": "./assets/backdrop.jpg",
+      "c1": "#0284c7",
+      "c2": "#f59e0b",
+      "c3": "#172554"
+    }
+  ],
+  "includeForks": false
+}
