@@ -1,7 +1,8 @@
 {
   "name": "Tanmay",
   "handle": "Tanmay.Sudo",
-  "githubUsername": "YOUR_GITHUB_USERNAME",
+  "githubUsername": "tanmaydatta-15",
+  "avatar": "./assets/avatar.jpg",
   "socials": [
     {
       "label": "Instagram · @tanmay.sudo",
@@ -27,25 +28,25 @@
       "c3": "#5a1a2a"
     },
     {
-      "title": "Green Light Tunnel",
-      "subtitle": "Night Snapshot",
-      "image": "./assets/tunnel.jpg",
+      "title": "Open-Source Builds",
+      "subtitle": "GitHub · tanmaydatta-15",
+      "image": "./assets/avatar.jpg",
       "c1": "#15803d",
       "c2": "#4ade80",
       "c3": "#052e16"
     },
     {
-      "title": "Color Walkway",
-      "subtitle": "Evening Walk",
-      "image": "./assets/walkway.jpg",
+      "title": "Android Releases",
+      "subtitle": "F-Droid Repository",
+      "image": "./assets/avatar.jpg",
       "c1": "#7b5cff",
       "c2": "#ff6b57",
       "c3": "#1e1b4b"
     },
     {
-      "title": "Festival Stage",
-      "subtitle": "Pandal Backdrop",
-      "image": "./assets/backdrop.jpg",
+      "title": "Web Player",
+      "subtitle": "Starter Audio Deck",
+      "image": "./assets/avatar.jpg",
       "c1": "#0284c7",
       "c2": "#f59e0b",
       "c3": "#172554"

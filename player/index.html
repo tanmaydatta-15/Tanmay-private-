@@ -6,7 +6,7 @@
     <title>Web Player — Tanmay.Sudo</title>
     <meta
       name="description"
-      content="Minimal starter Web Player for Tanmay.Sudo with ambient synth previews and local audio playback."
+      content="Minimal NepTune-styled starter Web Player for Tanmay.Sudo with ambient synth previews and local audio playback."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -514,11 +514,13 @@
       (function () {
         'use strict';
 
+        const DEFAULT_AVATAR = '../assets/avatar.jpg';
+
         const tracks = [
           {
             title: 'Agartala Dusk',
             artist: 'Tanmay.Sudo · Ambient Synth',
-            cover: '../assets/avatar.jpg',
+            cover: DEFAULT_AVATAR,
             duration: 48,
             freqs: [220, 277.18, 329.63],
             c1: '#b3122a',
@@ -526,9 +528,9 @@
             c3: '#5a1a2a',
           },
           {
-            title: 'Green Tunnel Echo',
-            artist: 'Tanmay.Sudo · Night Loop',
-            cover: '../assets/tunnel.jpg',
+            title: 'Midnight Pulse',
+            artist: 'Tanmay.Sudo · Synth Loop',
+            cover: DEFAULT_AVATAR,
             duration: 54,
             freqs: [196, 246.94, 293.66],
             c1: '#15803d',
@@ -536,9 +538,9 @@
             c3: '#052e16',
           },
           {
-            title: 'Color Walkway',
-            artist: 'Tanmay.Sudo · Evening Walk',
-            cover: '../assets/walkway.jpg',
+            title: 'Coral Horizon',
+            artist: 'Tanmay.Sudo · Evening Study',
+            cover: DEFAULT_AVATAR,
             duration: 60,
             freqs: [246.94, 293.66, 369.99],
             c1: '#7b5cff',
@@ -807,7 +809,7 @@
             tracks.push({
               title: file.name.replace(/\.[^/.]+$/, ''),
               artist: 'Local File',
-              cover: '../assets/backdrop.jpg',
+              cover: DEFAULT_AVATAR,
               duration: 0,
               objectUrl: URL.createObjectURL(file),
               c1: '#0284c7',
@@ -835,3 +837,4 @@
     </script>
   </body>
 </html>
+```

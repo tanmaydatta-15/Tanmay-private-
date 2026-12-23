@@ -1246,7 +1246,7 @@
                   <a href="#fdroid" class="btn-pill btn-primary">Download APK</a>
                   <a href="./player/" class="btn-pill btn-secondary">Open Web Player</a>
                   <a
-                    href="https://github.com/YOUR_GITHUB_USERNAME"
+                    href="https://github.com/tanmaydatta-15"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="btn-pill btn-ghost"
@@ -1324,7 +1324,7 @@
                 </p>
               </div>
               <a
-                href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories"
+                href="https://github.com/tanmaydatta-15?tab=repositories"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="section-link"
@@ -1390,7 +1390,7 @@
                 <p class="fdroid-copy">
                   Add Tanmay's personal F-Droid repo in your Android client to download and update signed APK builds directly from GitHub Pages.
                 </p>
-                <pre class="code-box"><code id="fdroid-repo-url">https://YOUR_GITHUB_USERNAME.github.io/fdroid/repo</code></pre>
+                <pre class="code-box"><code id="fdroid-repo-url">https://tanmaydatta-15.github.io/fdroid/repo</code></pre>
                 <button type="button" class="btn-pill btn-primary" id="copy-fdroid-btn">
                   Copy Repo URL
                 </button>
@@ -1559,7 +1559,8 @@
         const DEFAULT_CONFIG = {
           name: 'Tanmay',
           handle: 'Tanmay.Sudo',
-          githubUsername: 'YOUR_GITHUB_USERNAME',
+          githubUsername: 'tanmaydatta-15',
+          avatar: './assets/avatar.jpg',
           socials: [
             {
               label: 'Instagram · @tanmay.sudo',
@@ -1585,25 +1586,25 @@
               c3: '#5a1a2a',
             },
             {
-              title: 'Green Light Tunnel',
-              subtitle: 'Night Snapshot',
-              image: './assets/tunnel.jpg',
+              title: 'Open-Source Builds',
+              subtitle: 'GitHub · tanmaydatta-15',
+              image: './assets/avatar.jpg',
               c1: '#15803d',
               c2: '#4ade80',
               c3: '#052e16',
             },
             {
-              title: 'Color Walkway',
-              subtitle: 'Evening Walk',
-              image: './assets/walkway.jpg',
+              title: 'Android Releases',
+              subtitle: 'F-Droid Repository',
+              image: './assets/avatar.jpg',
               c1: '#7b5cff',
               c2: '#ff6b57',
               c3: '#1e1b4b',
             },
             {
-              title: 'Festival Stage',
-              subtitle: 'Pandal Backdrop',
-              image: './assets/backdrop.jpg',
+              title: 'Web Player',
+              subtitle: 'Starter Audio Deck',
+              image: './assets/avatar.jpg',
               c1: '#0284c7',
               c2: '#f59e0b',
               c3: '#172554',
@@ -1714,7 +1715,7 @@
           const fillEl = document.getElementById('hero-progress-fill');
 
           if (imgEl) {
-            imgEl.src = slide.image;
+            imgEl.src = slide.image || activeConfig.avatar || './assets/avatar.jpg';
             imgEl.alt = slide.title + ' — ' + slide.subtitle;
           }
           if (titleEl) titleEl.textContent = slide.title;
@@ -1745,7 +1746,7 @@
             card.setAttribute('aria-label', 'Open ' + slide.title + ' snapshot');
 
             const img = document.createElement('img');
-            img.src = slide.image;
+            img.src = slide.image || activeConfig.avatar || './assets/avatar.jpg';
             img.alt = slide.title + ' · ' + slide.subtitle;
             img.loading = idx === 0 ? 'eager' : 'lazy';
             img.setAttribute('referrerpolicy', 'no-referrer');
@@ -1818,7 +1819,7 @@
           const sub = document.getElementById('lightbox-sub');
           if (!lb || !img || !title || !sub) return;
 
-          img.src = slide.image;
+          img.src = slide.image || activeConfig.avatar || './assets/avatar.jpg';
           img.alt = slide.title + ' — ' + slide.subtitle;
           title.textContent = slide.title;
           sub.textContent = slide.subtitle;
@@ -1894,7 +1895,7 @@
         }
 
         async function loadGitHubRepos(config) {
-          const username = (config.githubUsername || 'YOUR_GITHUB_USERNAME').trim();
+          const username = (config.githubUsername || 'tanmaydatta-15').trim();
           const viewAllLink = document.getElementById('repos-view-all');
           const heroGitHub = document.getElementById('hero-github-link');
           const fallbackUrl = 'https://github.com/' + encodeURIComponent(username) + '?tab=repositories';
@@ -1904,8 +1905,8 @@
 
           if (!username || username === 'YOUR_GITHUB_USERNAME') {
             renderRepoFallback(
-              username || 'YOUR_GITHUB_USERNAME',
-              'Replace YOUR_GITHUB_USERNAME inside site-config.json with your GitHub handle to automatically load your public repositories here.'
+              username || 'tanmaydatta-15',
+              'Update githubUsername inside site-config.json to automatically load your public repositories here.'
             );
             return;
           }
@@ -2065,7 +2066,7 @@
             footerEl.textContent = (activeConfig.handle || 'Tanmay.Sudo') + ' · Built for GitHub Pages';
           }
 
-          const username = (activeConfig.githubUsername || 'YOUR_GITHUB_USERNAME').trim();
+          const username = (activeConfig.githubUsername || 'tanmaydatta-15').trim();
           const repoUrl = 'https://' + username + '.github.io/fdroid/repo';
           if (fdroidUrlEl) fdroidUrlEl.textContent = repoUrl;
 
