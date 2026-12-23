@@ -1,0 +1,12 @@
+{
+  "name": "tanmay-sudo-site",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node -e \"import('node:http').then(async ({default:http})=>{const fs=await import('node:fs');const path=await import('node:path');const root=process.cwd();const mimes={'.html':'text/html; charset=utf-8','.json':'application/json; charset=utf-8','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8'};http.createServer((req,res)=>{const urlPath=decodeURIComponent((req.url||'/').split('?')[0]);const safe=path.normalize(urlPath).replace(/^(\\.\\.[/\\\\])+/, '');let file=path.join(root,safe==='/'?'index.html':safe);if(fs.existsSync(file)&&fs.statSync(file).isDirectory())file=path.join(file,'index.html');if(!file.startsWith(root)||!fs.existsSync(file)){res.writeHead(404);res.end('Not found');return;}const ext=path.extname(file).toLowerCase();res.writeHead(200,{'Content-Type':mimes[ext]||'application/octet-stream'});fs.createReadStream(file).pipe(res);}).listen(Number(process.env.PORT||3000),'0.0.0.0',()=>console.log('Static server running on port 3000'));});\"",
+    "start": "npm run dev",
+    "build": "node -e \"import('node:fs').then(({default:fs})=>{fs.rmSync('dist',{recursive:true,force:true});fs.mkdirSync('dist',{recursive:true});for(const p of ['index.html','site-config.json','.nojekyll','player','assets']){if(fs.existsSync(p))fs.cpSync(p,'dist/'+p,{recursive:true,force:true});}console.log('Static build complete');});\"",
+    "lint": "node -e \"import('node:fs').then(({default:fs})=>{JSON.parse(fs.readFileSync('site-config.json','utf8'));for(const p of ['index.html','player/index.html','assets/avatar.jpg','.nojekyll']){if(!fs.existsSync(p))throw new Error('Missing '+p);}console.log('Static files verified');});\""
+  }
+}
